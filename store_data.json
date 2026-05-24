@@ -1,0 +1,28 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "age": 20,
+      "course": "B.Tech",
+      "skills": ["Python", "C++", "HTML"],
+      "isIntern": true
+    },
+    {
+      "id": 2,
+      "name": "Ananya Gupta",
+      "age": 21,
+      "course": "BCA",
+      "skills": ["Java", "SQL"],
+      "isIntern": false
+    },
+    {
+      "id": 3,
+      "name": "Aman Verma",
+      "age": 19,
+      "course": "B.Sc",
+      "skills": ["Python", "Data Analysis"],
+      "isIntern": true
+    }
+  ]
+}
